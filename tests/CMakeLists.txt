@@ -27,7 +27,7 @@ target_link_libraries(
     >
 )
 
-add_executable(sqlsmith_proto
+add_executable(sqlsmith_proto_test
   sqlsmith_proto.cc
   sql_query_proto_to_string.cc
   sql_query_proto_to_string.h
@@ -46,12 +46,12 @@ target_link_libraries(sql-query-proto
   ${PROTOBUF_LIBRARIES}
 )
 
-target_include_directories(sqlsmith_proto PUBLIC
+target_include_directories(sqlsmith_proto_test PUBLIC
   ${CMAKE_CURRENT_BINARY_DIR}
   ${SQL_INCLUDE_DIR}
 )
 
-target_link_libraries(sqlsmith_proto PUBLIC
+target_link_libraries(sqlsmith_proto_test PUBLIC
   sql-query-proto
   ${SQL_LIBRARIES}
   ${LPM_LIBRARIES}
