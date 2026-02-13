@@ -14,7 +14,7 @@ set(CMAKE_INCLUDE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake" ${CMAKE_INCLUDE_PATH}
 include(SetBuildParallelLevel)
 
 option(OSS_FUZZ "Enable support of OSS Fuzz" OFF)
-option(ENABLE_BUILD_PROTOBUF "Enable building Protobuf library" ON)
+option(BUNDLED_PROTOBUF "Enable building Protobuf library" ON)
 
 if(NOT CMAKE_CXX_COMPILER_ID STREQUAL "Clang" OR
    NOT CMAKE_C_COMPILER_ID STREQUAL "Clang")
@@ -29,7 +29,7 @@ endif()
 
 find_package(Protobuf)
 if (NOT Protobuf_FOUND)
-  set(ENABLE_BUILD_PROTOBUF ON)
+  set(BUNDLED_PROTOBUF ON)
 endif()
 
 include(BuildSQLite)

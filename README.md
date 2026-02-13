@@ -20,7 +20,7 @@ cmake --build build --parallel
 CMake options:
 
 - `OSS_FUZZ` enables support of OSS Fuzz.
-- `ENABLE_BUILD_PROTOBUF` enables building Protobuf library,
+- `BUNDLED_PROTOBUF` enables building Protobuf library,
   otherwise system library is used.
 
 ### Running
